@@ -1,0 +1,21 @@
+{
+  "name": "financial-system",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "asia": "set REGION=Asia && node server.js",
+    "europe": "set REGION=Europe && node server.js",
+    "america": "set REGION=America && node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Distributed Financial System using Google Cloud Spanner",
+  "dependencies": {
+    "@google-cloud/spanner": "^8.6.0",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}
